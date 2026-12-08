@@ -56,7 +56,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.9"
+          "text": "1.9.1"
         },
         {
           "class": "DepictionTableTextView",
@@ -146,6 +146,20 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 1.9.1",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- Fixed a crash that could happen in the background while music was playing\n- Bug fixes"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "Version 1.9",

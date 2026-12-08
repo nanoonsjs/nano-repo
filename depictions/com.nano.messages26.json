@@ -93,7 +93,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "2.0"
+          "text": "2.1"
         },
         {
           "class": "DepictionTableTextView",
@@ -178,6 +178,20 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 2.1",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- **+ Menu Icons**: pick the style of the + menu icons in Messages26 settings → Personalize: **Nano** (glass), **iOS 26** (Apple's flat iOS 26 icons) or **iOS 16** (each app's own icon)\n- iOS 26 style icons for Video as Voice and File as Voice\n- **Top search bar removed**: with the bottom search pill on, the search bar at the top of the conversation list is gone for good. Searching from the bottom pill works the same\n- Bug fixes"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "Version 2.0",
