@@ -1,243 +1,257 @@
 {
- "minVersion": "0.1",
- "class": "DepictionTabView",
- "tintColor": "#2f7dff",
- "headerImage": "https://nanoonsjs.github.io/nano-repo/depictions/img/control26-header.jpg",
- "tabs": [
-  {
-   "tabname": "Details",
-   "class": "DepictionStackView",
-   "views": [
+  "minVersion": "0.1",
+  "class": "DepictionTabView",
+  "tintColor": "#2f7dff",
+  "headerImage": "https://nanoonsjs.github.io/nano-repo/depictions/img/control26-header.jpg",
+  "tabs": [
     {
-     "class": "DepictionScreenshotsView",
-     "itemCornerRadius": 16,
-     "itemSize": "{200, 432}",
-     "screenshots": [
-      {
-       "url": "https://nanoonsjs.github.io/nano-repo/depictions/img/control26-shot1.jpg",
-       "accessibilityText": "Edit mode"
-      },
-      {
-       "url": "https://nanoonsjs.github.io/nano-repo/depictions/img/control26-shot2.jpg",
-       "accessibilityText": "Big Connectivity"
-      },
-      {
-       "url": "https://nanoonsjs.github.io/nano-repo/depictions/img/control26-shot3.jpg",
-       "accessibilityText": "Big Music player"
-      }
-     ]
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 16,
+          "itemSize": "{200, 432}",
+          "screenshots": [
+            {
+              "url": "https://nanoonsjs.github.io/nano-repo/depictions/img/control26-shot1.jpg",
+              "accessibilityText": "Edit mode"
+            },
+            {
+              "url": "https://nanoonsjs.github.io/nano-repo/depictions/img/control26-shot2.jpg",
+              "accessibilityText": "Big Connectivity"
+            },
+            {
+              "url": "https://nanoonsjs.github.io/nano-repo/depictions/img/control26-shot3.jpg",
+              "accessibilityText": "Big Music player"
+            }
+          ]
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**The iOS 26 Control Center for iOS 16.** Liquid glass controls, a real edit mode and pages, all inside Apple's own Control Center.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Edit mode",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Tap **+** at the top to edit: controls glow instead of wiggle.\n- **Hold and drag** any control anywhere on a 4 × 7 grid, gaps allowed.\n- **Resize** with the corner handle, remove with the **−** badge.\n- **Add a Control** sheet, including extra copies of Connectivity and Music.\n- **Layout presets**: save layouts and switch between them.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Pages",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Up to **6 pages**, each its own 4 × 7 grid. Swipe up and down to snap between them.\n- Page icons on the right: tap one, or slide along them to jump.\n- Add a page while editing; empty pages remove themselves.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Big layouts",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **Connectivity** at 2×2, 4×4, 4×6 or 4×7 with labeled cards (Wi-Fi network, AirDrop, Cellular, Bluetooth, Hotspot). Tap the Wi-Fi or Bluetooth arrows to open their settings.\n- **Music** at 2×2, 4×2, 4×4, 4×6 or 4×7: artwork, scrubber, love, volume and AirPlay. The sliders move like Apple's: they grow while you hold them and stretch at the ends.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "And more",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Liquid glass music module with artwork and a round AirPlay button\n- Colored slider icons with bounce, jelly buttons\n- **Slide to power off** from the power button at the top\n- Controls drop in one by one when Control Center opens\n- Settings > Control Center redesigned like iOS 18, with **Reset Control Center**",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Version",
+          "text": "1.2.12"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Developer",
+          "text": "nano"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Compatibility",
+          "text": "iOS 15 – 16, rootless and rootful"
+        },
+        {
+          "class": "DepictionSeparatorView",
+          "c26help": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Help & Support",
+          "useBoldText": true,
+          "useBottomMargin": true,
+          "c26help": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Report a Bug",
+          "action": "mailto:batmangamingghh@gmail.com?subject=Control26%20bug%20report&body=Device%20and%20iOS%20version%3A%0AJailbreak%3A%0AWhat%20happened%3A%0A",
+          "openExternal": true,
+          "c26help": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Support nano on Cash App 💸",
+          "action": "https://cash.app/$naniishotl",
+          "openExternal": true,
+          "c26help": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "More from nano",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "iOS 26 Packages — get all of them at once",
+          "action": "depiction-https://nanoonsjs.github.io/nano-repo/depictions/com.nano.ios26packages.json"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Messages26 — The iOS 26 Messages experience",
+          "action": "depiction-https://nanoonsjs.github.io/nano-repo/depictions/com.nano.messages26.json"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "MusicPill — The iOS 26 Apple Music look",
+          "action": "depiction-https://nanoonsjs.github.io/nano-repo/depictions/com.nano.musicpill.json"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Photos26 — The iOS 26 Photos experience",
+          "action": "depiction-https://nanoonsjs.github.io/nano-repo/depictions/com.nano.photos26.json"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "LiquidLock — Animated Face ID",
+          "action": "depiction-https://nanoonsjs.github.io/nano-repo/depictions/com.nano.liquidlock.json"
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "Made by nano · iPhone 13 Pro Max tested",
+          "alignment": 1,
+          "fontSize": 13,
+          "textColor": "#8e8e93",
+          "margins": "{12, 16}"
+        }
+      ]
     },
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "**The iOS 26 Control Center for iOS 16.** Liquid glass controls, a real edit mode and pages, all inside Apple's own Control Center.",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Edit mode",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- Tap **+** at the top to edit: controls glow instead of wiggle.\n- **Hold and drag** any control anywhere on a 4 \u00d7 7 grid, gaps allowed.\n- **Resize** with the corner handle, remove with the **\u2212** badge.\n- **Add a Control** sheet, including extra copies of Connectivity and Music.\n- **Layout presets**: save layouts and switch between them.",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Pages",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- Up to **6 pages**, each its own 4 \u00d7 7 grid. Swipe up and down to snap between them.\n- Page icons on the right: tap one, or slide along them to jump.\n- Add a page while editing; empty pages remove themselves.",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Big layouts",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- **Connectivity** at 2\u00d72, 4\u00d74, 4\u00d76 or 4\u00d77 with labeled cards (Wi-Fi network, AirDrop, Cellular, Bluetooth, Hotspot). Tap the Wi-Fi or Bluetooth arrows to open their settings.\n- **Music** at 2\u00d72, 4\u00d72, 4\u00d74, 4\u00d76 or 4\u00d77: artwork, scrubber, love, volume and AirPlay. The sliders move like Apple's: they grow while you hold them and stretch at the ends.",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "And more",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- Liquid glass music module with artwork and a round AirPlay button\n- Colored slider icons with bounce, jelly buttons\n- **Slide to power off** from the power button at the top\n- Controls drop in one by one when Control Center opens\n- Settings > Control Center redesigned like iOS 18, with **Reset Control Center**",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionTableTextView",
-     "title": "Version",
-     "text": "1.2.6"
-    },
-    {
-     "class": "DepictionTableTextView",
-     "title": "Developer",
-     "text": "nano"
-    },
-    {
-     "class": "DepictionTableTextView",
-     "title": "Compatibility",
-     "text": "iOS 15 \u2013 16, rootless and rootful"
-    },
-    {
-     "class": "DepictionSeparatorView",
-     "c26help": true
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Help & Support",
-     "useBoldText": true,
-     "useBottomMargin": true,
-     "c26help": true
-    },
-    {
-     "class": "DepictionTableButtonView",
-     "title": "Report a Bug",
-     "action": "mailto:batmangamingghh@gmail.com?subject=Control26%20bug%20report&body=Device%20and%20iOS%20version%3A%0AJailbreak%3A%0AWhat%20happened%3A%0A",
-     "openExternal": true,
-     "c26help": true
-    },
-    {
-     "class": "DepictionTableButtonView",
-     "title": "Support nano on Cash App \ud83d\udcb8",
-     "action": "https://cash.app/$naniishotl",
-     "openExternal": true,
-     "c26help": true
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "More from nano",
-     "useBoldText": true,
-     "useBottomMargin": true
-    },
-    {
-     "class": "DepictionTableButtonView",
-     "title": "iOS 26 Packages \u2014 get all of them at once",
-     "action": "depiction-https://nanoonsjs.github.io/nano-repo/depictions/com.nano.ios26packages.json"
-    },
-    {
-     "class": "DepictionTableButtonView",
-     "title": "Messages26 \u2014 The iOS 26 Messages experience",
-     "action": "depiction-https://nanoonsjs.github.io/nano-repo/depictions/com.nano.messages26.json"
-    },
-    {
-     "class": "DepictionTableButtonView",
-     "title": "MusicPill \u2014 The iOS 26 Apple Music look",
-     "action": "depiction-https://nanoonsjs.github.io/nano-repo/depictions/com.nano.musicpill.json"
-    },
-    {
-     "class": "DepictionTableButtonView",
-     "title": "Photos26 \u2014 The iOS 26 Photos experience",
-     "action": "depiction-https://nanoonsjs.github.io/nano-repo/depictions/com.nano.photos26.json"
-    },
-    {
-     "class": "DepictionTableButtonView",
-     "title": "LiquidLock \u2014 Animated Face ID",
-     "action": "depiction-https://nanoonsjs.github.io/nano-repo/depictions/com.nano.liquidlock.json"
-    },
-    {
-     "class": "DepictionLabelView",
-     "text": "Made by nano \u00b7 iPhone 13 Pro Max tested",
-     "alignment": 1,
-     "fontSize": 13,
-     "textColor": "#8e8e93",
-     "margins": "{12, 16}"
+      "tabname": "Changelog",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 1.2.12",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- **Edit mode pages**: a control you add while editing page 2 or later now goes on that page instead of page 1\n- **Edit mode**: the resize handles of controls on other pages no longer peek in at the top\n- **Resized buttons**: the \"on\" fill (like Dark Mode made tall) now fills the control's pill shape perfectly\n- Fixed a freeze on incoming calls when used with other Control Center tweaks\n- Bug fixes"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 1.2.6",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- **Fixed a freeze on incoming calls**: SpringBoard no longer locks up and resprings when a call comes in\n- **RootHide support**: a native RootHide build, no converting needed\n- Bug fixes"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 1.2.5",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- **Liquid glass**: our glass buttons are now real liquid glass that bends the light at its edges\n- Bug fixes"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 1.2.1",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- **iOS 18 / iOS 26 look** switch, plus round module shapes\n- Works on smaller iPhones: no more overlapping connectivity controls or stray lines\n- **Redesigned settings** with a header and sections\n- Bug fixes"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 1.1",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Apple's AirDrop icon on the big Connectivity cards\n- Wi-Fi and Bluetooth arrows open their settings\n- Smoother page switching: hold and slide along the page icons, controls shrink while the header and buttons stay put\n- Music sliders work like Apple's (no jumping to your finger, grow while held, stretch at the ends) and no longer flicker\n- 4x2 music player buttons centered\n- Big Music / Connectivity disappear instantly when Control Center closes\n- Hold and drag works from anywhere on a control in edit mode\n- Apple's AirPlay / pause icons stay hidden after opening the player",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 1.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "First official release: edit mode, pages, big layouts, presets, opening animation and the new Control Center settings page.",
+          "useSpacing": true
+        }
+      ]
     }
-   ]
-  },
-  {
-   "tabname": "Changelog",
-   "class": "DepictionStackView",
-   "views": [
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Version 1.2.6",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "useSpacing": true,
-     "markdown": "- **Fixed a freeze on incoming calls**: SpringBoard no longer locks up and resprings when a call comes in\n- **RootHide support**: a native RootHide build, no converting needed\n- Bug fixes"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Version 1.2.5",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "useSpacing": true,
-     "markdown": "- **Liquid glass**: our glass buttons are now real liquid glass that bends the light at its edges\n- Bug fixes"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Version 1.2.1",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "useSpacing": true,
-     "markdown": "- **iOS 18 / iOS 26 look** switch, plus round module shapes\n- Works on smaller iPhones: no more overlapping connectivity controls or stray lines\n- **Redesigned settings** with a header and sections\n- Bug fixes"
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Version 1.1",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "- Apple's AirDrop icon on the big Connectivity cards\n- Wi-Fi and Bluetooth arrows open their settings\n- Smoother page switching: hold and slide along the page icons, controls shrink while the header and buttons stay put\n- Music sliders work like Apple's (no jumping to your finger, grow while held, stretch at the ends) and no longer flicker\n- 4x2 music player buttons centered\n- Big Music / Connectivity disappear instantly when Control Center closes\n- Hold and drag works from anywhere on a control in edit mode\n- Apple's AirPlay / pause icons stay hidden after opening the player",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Version 1.0",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "First official release: edit mode, pages, big layouts, presets, opening animation and the new Control Center settings page.",
-     "useSpacing": true
-    }
-   ]
-  }
- ]
+  ]
 }

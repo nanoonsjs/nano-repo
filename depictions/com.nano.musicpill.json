@@ -56,7 +56,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.9.1"
+          "text": "1.16"
         },
         {
           "class": "DepictionTableTextView",
@@ -146,6 +146,20 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 1.16",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- **Artist & Album Page Colors (iOS 27)**: artist and album pages take a deep color from the artist's photo or the album cover, with the artist's name in a bold logo style (Settings → MusicPill, off by default, needs Increase Contrast off)\n- **Tab Bar & Accent Color**: Pink (Music's own), Blue (iOS 27: blue tab bar, the rest of Music black & white) or your own hex color\n- Selected search filter (Top Results, Artists...) is readable again\n- Queue: the \"From <album>\" / Autoplay header no longer hides under the shuffle/repeat buttons\n- No faint square behind the share / ••• buttons on artist and album pages\n- The player's ••• is never cut off\n- Bug fixes"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "Version 1.9.1",
