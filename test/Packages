@@ -40,23 +40,6 @@ SHA1: 5e688fca80839beb1baa22e5b150bebb0e2e8c6b
 SHA256: 3a2338457765b41c8563a574108c88e04db30caa20efd4e62a0178a71f7988f1
 SileoDepiction: https://nanoonsjs.github.io/nano-repo/test/depictions/com.nano.control26.json
 
-Package: com.nano.instaglass
-Name: InstaGlass
-Description: Turns Instagram's floating tab bar into an iOS 26 liquid glass pill, with a glass selection bubble that stretches like liquid when you switch tabs. Made by nano.
-Maintainer: nano
-Author: nano
-Section: Tweaks
-Depends: mobilesubstrate
-Architecture: iphoneos-arm64
-Version: 0.3.5
-Installed-Size: 240
-Filename: debs/com.nano.instaglass_0.3.5_iphoneos-arm64.deb
-Size: 26104
-MD5sum: 325008cb09318115ded509de40284b75
-SHA1: 9366072bf629140afd0137ca5469f37fa1ecd909
-SHA256: f3248186b73c6ef9ec57ca3411f7c200912772c6872bfd8500598a5d59799403
-SileoDepiction: https://nanoonsjs.github.io/nano-repo/test/depictions/com.nano.instaglass.json
-
 Package: com.nano.liquidlock
 Name: LiquidLock
 Description: Animated Face ID for notched iPhones. The lock turns into a Face ID face that waits for you while Face ID looks (and on the passcode screen), curls into a spinning ring with a check when you unlock, and shakes like jelly when it does not recognize you. Made by nano.

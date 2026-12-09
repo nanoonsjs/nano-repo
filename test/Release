@@ -7,12 +7,12 @@ Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: Test builds by nano
 MD5Sum:
- 7bbdcf5354a1adc15585851408d1b785 6963 Packages
- cece4abe8a69508d66e8943921b95891 2151 Packages.gz
- eb572cba363f63ab90ff1b74c62dc5a0 2356 Packages.bz2
- 09b9db67afe0ec470eca539942223fb5 2156 Packages.xz
+ 090844c20f8fdcc68ced2cea3bf87a07 6278 Packages
+ b434a1973eac4694ffde4084102cba62 1937 Packages.gz
+ d1594c0c4b89f15fcebce6056cf2fda8 2190 Packages.bz2
+ f823dd84ed1f12908da2a90aaed205dd 1964 Packages.xz
 SHA256:
- 31062ee43866719ed09945a499bab3bf6be8b6dcec62ea2b7f6c450f60ddeb35 6963 Packages
- 12fdc3be7af08eba9eadc908a4b08ec1381700ac242d439e784899b21da96dd3 2151 Packages.gz
- c85808a70971387be64172871772ed8e5cb060b4dd34813c729e2afcc0e53f10 2356 Packages.bz2
- c13c7e083bd2b72a13d6c432bd062920f3a0399e091d1b0d0e132282aaa40fa4 2156 Packages.xz
+ de9242f0ebb36fb099f685c0da55c22cdd3677dc91669f662ca68fa47d4abf2e 6278 Packages
+ 7e5b92ac3ea35e84a7e7330008d006689e209287338f141d25c2f62be05cdd31 1937 Packages.gz
+ ed7471fe767c7d5ff456feda2df81569ddf02abfea2f3cc968192495e9483457 2190 Packages.bz2
+ caacf02ba427d350b666d35891a24dfa6f321c71c18053a596e7f1bdba19e622 1964 Packages.xz
