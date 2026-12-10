@@ -91,9 +91,34 @@
           "class": "DepictionSeparatorView"
         },
         {
+          "class": "DepictionSubheaderView",
+          "title": "Keep Unsent Messages (Pro): how it works",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1. Turn on **Keep Unsent Messages** in Messages26 settings first. Only messages unsent *after* it's on can be kept.\n2. When someone unsends an iMessage they sent you, Messages26 saves it right before iOS wipes it.\n3. Under **\"… unsent a message\"** in the chat you'll see what it said.\n4. Photos, videos and files they unsend are kept too: Messages26 settings → Keep Unsent Messages → **Unsent Messages**.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Not working?",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Open Messages26 settings → Keep Unsent Messages → **How It Works · Not Working?** to see a live status check (Pro, switch, background part).\n\n1. **Reinstall Messages26 in Sileo.** Installing restarts the Messages background service where the keeper runs; a respring alone doesn't. A userspace reboot works too.\n2. It only works for **iMessages** (blue). SMS can't be unsent.\n3. Only messages **other people** unsend are kept, not yours.\n4. Ask someone to send and unsend a test message, then check Unsent Messages.\n5. Still nothing? Tap **Copy Log** on that screen and send it to nano with Report a Bug.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "2.1"
+          "text": "2.1.2"
         },
         {
           "class": "DepictionTableTextView",
@@ -178,6 +203,20 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 2.1.2",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **Keep Unsent Messages (Pro)**: new \"How It Works · Not Working?\" screen with a live status check and step-by-step fixes. It opens on its own the first time you turn the feature on\n- The search bar is only at the bottom of the conversation list now (removed from the top)\n- **iOS 26 + menu icons** in full quality, including Video as Voice and File as Voice\n- The App Store item in the + menu gets the right icon",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "Version 2.1",

@@ -154,13 +154,13 @@ Section: Tweaks
 Depends: mobilesubstrate, preferenceloader
 SileoDepiction: https://nanoonsjs.github.io/nano-repo/depictions/com.nano.messages26.json
 Architecture: iphoneos-arm
-Version: 2.1
-Installed-Size: 3232
-Filename: debs/com.nano.messages26_2.1_iphoneos-arm.deb
-Size: 1145686
-MD5sum: 03062b8040e668b59670639804ca4dd6
-SHA1: 0986d6124dcd976a0b2b8d044e4454aa3838cfdf
-SHA256: 0809b441e40823af68c50b68e8a22b4136710a5fb29acb74796e7a8823ecdbf4
+Version: 2.1.2
+Installed-Size: 3264
+Filename: debs/com.nano.messages26_2.1.2_iphoneos-arm.deb
+Size: 1152350
+MD5sum: 3a582d8705e93507326fe9006f25c37d
+SHA1: 5ce3033187167443b574041ebb9e863f42a61eca
+SHA256: 9086095785eb176d863e37c9960f2b126482e85139837d565c3a42df374c3657
 Header: https://nanoonsjs.github.io/nano-repo/depictions/img/messages26-header4.jpg
 Icon: https://nanoonsjs.github.io/nano-repo/icons/com.nano.messages26.png?v=1793809350
 
@@ -173,13 +173,13 @@ Section: Tweaks
 Depends: mobilesubstrate, preferenceloader
 SileoDepiction: https://nanoonsjs.github.io/nano-repo/depictions/com.nano.messages26.json
 Architecture: iphoneos-arm64
-Version: 2.1
-Installed-Size: 3232
-Filename: debs/com.nano.messages26_2.1_iphoneos-arm64.deb
-Size: 1145578
-MD5sum: 55cf50909a2bb5b1a0a775ffc1386633
-SHA1: b28ac9a3ba46339919ecea7f921ca9169b86ce82
-SHA256: 28c28f66fec132a87188c24bdb67dde81c515e560c75c266ac4395e5421a54f8
+Version: 2.1.2
+Installed-Size: 3264
+Filename: debs/com.nano.messages26_2.1.2_iphoneos-arm64.deb
+Size: 1152194
+MD5sum: 419042e084481a76a8034ad485a78bf8
+SHA1: fac9523863f58700874d638d7172ee17262b83f9
+SHA256: 770ac459315678a9606506833bcc3a0c66cb8bcf173298efbb823ab2df6b0cb5
 Header: https://nanoonsjs.github.io/nano-repo/depictions/img/messages26-header4.jpg
 Icon: https://nanoonsjs.github.io/nano-repo/icons/com.nano.messages26.png?v=1793809350
 
@@ -192,13 +192,13 @@ Section: Tweaks
 Depends: mobilesubstrate, preferenceloader
 SileoDepiction: https://nanoonsjs.github.io/nano-repo/depictions/com.nano.messages26.json
 Architecture: iphoneos-arm64e
-Version: 2.1
-Installed-Size: 3232
-Filename: debs/com.nano.messages26_2.1_iphoneos-arm64e.deb
-Size: 1145024
-MD5sum: 472be511db1957cedaf7a2da54863d97
-SHA1: fdf524230919c10171cb0c90c6f359840a41099d
-SHA256: d6518928fa083191802b09314fb3a6d75a0fcc5387f2fb9da1287f76d203155c
+Version: 2.1.2
+Installed-Size: 3264
+Filename: debs/com.nano.messages26_2.1.2_iphoneos-arm64e.deb
+Size: 1151092
+MD5sum: 6054fc86c9a9cc5fa73392368bfdc6bd
+SHA1: 503b3d72f66ad51d90a86fe59136e15159c7a249
+SHA256: d183ff489d2de8d86abd04adb22c7d8701bb776a5969c883b334fa5bf77dd303
 Header: https://nanoonsjs.github.io/nano-repo/depictions/img/messages26-header4.jpg
 Icon: https://nanoonsjs.github.io/nano-repo/icons/com.nano.messages26.png?v=1793809350
 
@@ -213,13 +213,13 @@ Conflicts: com.user.musicpill
 Replaces: com.user.musicpill
 Provides: com.user.musicpill
 Architecture: iphoneos-arm
-Version: 1.16
+Version: 1.17
 Installed-Size: 2012
-Filename: debs/com.nano.musicpill_1.16_iphoneos-arm.deb
-Size: 763762
-MD5sum: 0c8442421dc4e7c429250f29e6d82cc0
-SHA1: 867993de90d15a71b551e06a9fcb70017ba70632
-SHA256: 6a87581c2b48d6f1a7d33ea89909b24fa413e3eed9909d8634078b238328fa0f
+Filename: debs/com.nano.musicpill_1.17_iphoneos-arm.deb
+Size: 754250
+MD5sum: a2fc84af5dfff3f94fea110bd1786f3f
+SHA1: 1b2b42aae2a4853ab9b89ede16e520a4eb3b06a4
+SHA256: c2701f1fee4882bcea6be52a39ecdf8235385bb6752ac5a0b3942460ae934a66
 Depiction: https://nanoonsjs.github.io/nano-repo/
 SileoDepiction: https://nanoonsjs.github.io/nano-repo/depictions/com.nano.musicpill.json
 Header: https://nanoonsjs.github.io/nano-repo/depictions/img/musicpill-header2.jpg
@@ -236,13 +236,13 @@ Conflicts: com.user.musicpill
 Replaces: com.user.musicpill
 Provides: com.user.musicpill
 Architecture: iphoneos-arm64
-Version: 1.16
+Version: 1.17
 Installed-Size: 2012
-Filename: debs/com.nano.musicpill_1.16_iphoneos-arm64.deb
-Size: 764300
-MD5sum: 274ff4f710569b7e12e29a69a881303b
-SHA1: 935f38dbaced1c7a54b337c0e01635adff2e20ad
-SHA256: 3420879d12f01185d190c931799d2f2a556a0897352b7c798c55d80a72746df0
+Filename: debs/com.nano.musicpill_1.17_iphoneos-arm64.deb
+Size: 755684
+MD5sum: 19aaadcf9ad1efe055844cb4531f1cd3
+SHA1: 40a10afd3e6d8735ea4dceeac071e4436b42d02f
+SHA256: e343546b6189470d6055a4e68cbad6021a2441a731c3432fbd74e811d6868b8e
 Depiction: https://nanoonsjs.github.io/nano-repo/
 SileoDepiction: https://nanoonsjs.github.io/nano-repo/depictions/com.nano.musicpill.json
 Header: https://nanoonsjs.github.io/nano-repo/depictions/img/musicpill-header2.jpg
