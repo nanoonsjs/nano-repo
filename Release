@@ -7,12 +7,12 @@ Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: iOS 26 style tweaks for iOS 15 and 16 by nano
 MD5Sum:
- bc6b1ef3044d3e2e9c1ccf98ec354396 14712 Packages
- a4c25045974f2c057edcf791e18f81c2 2976 Packages.gz
- 94dbcfe14f92e2072bf703fd5273c5a3 3309 Packages.bz2
- 07f14766774351d52df723a4a9895e30 2868 Packages.xz
+ 16d9fab66a33e0769376f24eb76dde45 14694 Packages
+ db55f7d51fbee3032413d77358240186 2985 Packages.gz
+ 567c0eaed4c4feac3971286b409a318b 3309 Packages.bz2
+ 86664366dac9ca037650bc2c76959dc4 2868 Packages.xz
 SHA256:
- 9561d70bf70698afd5a232491b2ba50c8ce115243ffe8f3d610bef3e33feba8f 14712 Packages
- ebd2f6e2f732e143ead60a23a5ade66325bb6344f3d65223e47656837c58cbfc 2976 Packages.gz
- f4f270ae987a3f1c7c88333fa8adfcc4ffe6ef7a2e5fd3569d392f05eca7fe7b 3309 Packages.bz2
- 083526c6c2233d23eb7a37e1b917b36b47aa9c9d12b4d68f6d870fe62ad761e1 2868 Packages.xz
+ 90007d2cda8b4205eef1352da9446244bcf8f76a6241d3a5315d32ce34cdcd8a 14694 Packages
+ b6549e256f4b8ef6983945ed8a9ec454422ce7f1008f57f9950e60abc0d2723d 2985 Packages.gz
+ 0364029a95478b652d1c1ffd69eb2cf6d115c1a3ac23fdf0a9efdac11a390f26 3309 Packages.bz2
+ 4b9eed384c1e1670cb04e369e38d87a376a5ee64f8125c6b8188bf4cd1e4b023 2868 Packages.xz

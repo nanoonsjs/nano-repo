@@ -85,7 +85,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.2.12"
+          "text": "1.5"
         },
         {
           "class": "DepictionTableTextView",
@@ -170,6 +170,20 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 1.5",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **iOS 26 page switching**: pages sit a full screen apart and snap in with a spring; side page icons light up right away and hide while a control is open\n- **Smoother**: heavy refreshes wait until a page stops moving; less lag in edit mode\n- **Apple's power off**: hold the power button for Apple's own slide to power off; cancel takes you to the lock screen\n- **Edit mode**: tap an empty spot to finish, hold an empty spot to start; bigger resize handle, brighter controls, faster glow\n- **Music**: the opened Now Playing page has an iOS 26 layout (times under the bar, compact output pill); the big page player shows recently played albums when nothing plays; song bar glides\n- **AirPlay**: buttons show your output (AirPods, headphones, speaker...) and open Apple's own output list\n- **Fixes**: music player no longer shows behind opened controls, no blur strip under the status bar, cleaner song title changes, no doubled arrows\n- Smaller **+** and **power** buttons without an outline",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "Version 1.2.12",
