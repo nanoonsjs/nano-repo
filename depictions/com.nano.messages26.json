@@ -118,7 +118,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "2.1.2"
+          "text": "2.1.3"
         },
         {
           "class": "DepictionTableTextView",
@@ -203,6 +203,20 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 2.1.3",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Keep Unsent Messages: the status check no longer says the background part isn't running when it is (it read a line from the log that gets trimmed over time)",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "Version 2.1.2",
