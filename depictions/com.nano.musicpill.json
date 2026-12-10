@@ -56,7 +56,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.17"
+          "text": "1.18"
         },
         {
           "class": "DepictionTableTextView",
@@ -146,6 +146,20 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 1.18",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- New **Lower Pill** slider: moves the Now Playing pill down toward the tab bar (0 to 20 points, off by default). Only the full-size pill moves; taps still work on all of it\n- Fixed the pill sometimes disappearing when the bars collapsed or expanded while scrolling",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "Version 1.17",
