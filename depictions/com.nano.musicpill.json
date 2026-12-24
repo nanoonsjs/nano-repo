@@ -56,7 +56,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.18"
+          "text": "1.20"
         },
         {
           "class": "DepictionTableTextView",
@@ -146,6 +146,20 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 1.20",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- New **Pill Width** slider: makes the Now Playing pill wider, up to the stock iOS 26 width (off by default)\n- Song Change Splash no longer shows on the minimized pill, waits for the pill to settle, and no longer flashes or moves when you touch it\n- The Dynamic Pill now closes at the same speed you drag it down",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "Version 1.18",
