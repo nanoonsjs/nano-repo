@@ -104,10 +104,10 @@ Author: nano
 Section: Utilities
 Depends: firmware (>= 15.0)
 Architecture: iphoneos-arm64
-Version: 0.1
+Version: 0.2
 Installed-Size: 232
-Filename: debs/com.nano.nanomirror_0.1_iphoneos-arm64.deb
-Size: 27272
-MD5sum: e1e0cd77a13d2a51b51c2defb448cad2
-SHA1: 566f4752dc9c6293bddcd780e92900275d3f41f7
-SHA256: ceeb8a5c3f25c2d068db9048fe742de76a20f4faf72073c96e45532f9296427b
+Filename: debs/com.nano.nanomirror_0.2_iphoneos-arm64.deb
+Size: 27268
+MD5sum: 00ba5dac5172992f2fa7033efcf90af2
+SHA1: b5ba954a96405576949098203adf3aed0ce2554a
+SHA256: b0788d5e081601d156735ecc6dd597a1350258c7b8da5cc81fc88f247952f181
