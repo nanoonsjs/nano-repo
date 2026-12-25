@@ -45,13 +45,13 @@ Author: nano
 Section: Tweaks
 Depends: mobilesubstrate, preferenceloader
 Architecture: iphoneos-arm64
-Version: 2.1.5
+Version: 2.1.6
 Installed-Size: 3280
-Filename: debs/com.nano.messages26_2.1.5_iphoneos-arm64.deb
-Size: 1149118
-MD5sum: 9739623d28393b4dba1a19a7e2e5aeda
-SHA1: 6cd6f101342828b26d3f1d3196713f135b836c7b
-SHA256: 3e6c3517671da4f56654a2d559f41430342d41f05746605ca148f64e2b514119
+Filename: debs/com.nano.messages26_2.1.6_iphoneos-arm64.deb
+Size: 1154920
+MD5sum: 7be34b91181b21c502e5aaa4f91f0f13
+SHA1: b88dd9675e7b4a4749296dbf4f4488c3173877f3
+SHA256: 5a385f6990a2c35d2c7e69faaa8cdca6abb0b845a11c199c0150b3fd2f7b84d4
 SileoDepiction: https://nanoonsjs.github.io/nano-repo/test/depictions/com.nano.messages26.json
 
 Package: com.nano.musicpill
@@ -104,10 +104,10 @@ Author: nano
 Section: Utilities
 Depends: firmware (>= 15.0)
 Architecture: iphoneos-arm64
-Version: 0.2
+Version: 0.3
 Installed-Size: 232
-Filename: debs/com.nano.nanomirror_0.2_iphoneos-arm64.deb
-Size: 27268
-MD5sum: 00ba5dac5172992f2fa7033efcf90af2
-SHA1: b5ba954a96405576949098203adf3aed0ce2554a
-SHA256: b0788d5e081601d156735ecc6dd597a1350258c7b8da5cc81fc88f247952f181
+Filename: debs/com.nano.nanomirror_0.3_iphoneos-arm64.deb
+Size: 28344
+MD5sum: b5342792308f473ab792a66d55fbf03c
+SHA1: 9aabbc8384de9906601dde4d058619b7a74fe366
+SHA256: 9812d3acb18f5f6b8d7473767e04760431e26f4f31922699e5b54ca5ced8c73c
