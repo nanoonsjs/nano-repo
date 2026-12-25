@@ -95,3 +95,19 @@ MD5sum: 7d1e9c75eef8a7c55257f37b14857047
 SHA1: 424edce766cdaa6305024758a4a98c8ceceed3d8
 SHA256: 59b428bc06a0940efb331417005844d4bcfcb7b645f61ca433728ed4e823596e
 SileoDepiction: https://nanoonsjs.github.io/nano-repo/test/depictions/com.nano.photos26.json
+
+Package: com.nano.nanomirror
+Name: NanoMirror
+Description: iPhone Mirroring for jailbroken iOS 15 and 16. See and control your iPhone from your Mac (also on the Lock Screen), take screenshots straight to your Mac, drop files and tweaks (.deb) onto the window to send or install them, and respring from your Mac. Needs the NanoMirror Mac app on the same Wi-Fi. Made by nano.
+Maintainer: nano
+Author: nano
+Section: Utilities
+Depends: firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 0.1
+Installed-Size: 232
+Filename: debs/com.nano.nanomirror_0.1_iphoneos-arm64.deb
+Size: 27272
+MD5sum: e1e0cd77a13d2a51b51c2defb448cad2
+SHA1: 566f4752dc9c6293bddcd780e92900275d3f41f7
+SHA256: ceeb8a5c3f25c2d068db9048fe742de76a20f4faf72073c96e45532f9296427b
