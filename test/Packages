@@ -10,34 +10,13 @@ Replaces: com.user.control26
 Provides: com.user.control26
 Icon: file:///var/jb/usr/share/Control26/icon.png
 Architecture: iphoneos-arm64
-Version: 1.2.10
-Installed-Size: 1104
-Filename: debs/com.nano.control26_1.2.10_iphoneos-arm64.deb
-Size: 503618
-MD5sum: c0919cf1c5f65bcf6f267b605bf42ffc
-SHA1: c2dff918e42ae078611a1b6c1ce79bf8c52d72ae
-SHA256: d1036af4dcfb8126bf2afd51526e9b0ad03e0603bae64ba23347ec02e313e9f5
-SileoDepiction: https://nanoonsjs.github.io/nano-repo/test/depictions/com.nano.control26.json
-
-Package: com.nano.control26
-Name: Control26
-Description: The iOS 26 Control Center for iOS 16: edit mode with free placement and resizing, Add a Control, up to 6 pages, big Music and Connectivity layouts, layout presets, liquid glass music module, slide to power off, drop-in opening animation and an iOS 18 style settings page. Made by nano.
-Maintainer: nano
-Author: nano
-Section: Tweaks
-Depends: mobilesubstrate, preferenceloader
-Conflicts: com.user.control26
-Replaces: com.user.control26
-Provides: com.user.control26
-Icon: file:///var/jb/usr/share/Control26/icon.png
-Architecture: iphoneos-arm64e
-Version: 1.2.10
-Installed-Size: 1104
-Filename: debs/com.nano.control26_1.2.10_iphoneos-arm64e.deb
-Size: 503474
-MD5sum: 349999ac9ae341e4189879504461c7b9
-SHA1: 5e688fca80839beb1baa22e5b150bebb0e2e8c6b
-SHA256: 3a2338457765b41c8563a574108c88e04db30caa20efd4e62a0178a71f7988f1
+Version: 1.5.2
+Installed-Size: 1216
+Filename: debs/com.nano.control26_1.5.2_iphoneos-arm64.deb
+Size: 534502
+MD5sum: d7e3fff4f15538c7faa81841ac59697c
+SHA1: 16aca986bc4f158b529331894a5d6d78411d64f0
+SHA256: 53ea36f9517c78024171c847e2275b1a5445ce8d5d2de109fa438737145891ef
 SileoDepiction: https://nanoonsjs.github.io/nano-repo/test/depictions/com.nano.control26.json
 
 Package: com.nano.liquidlock
@@ -66,30 +45,13 @@ Author: nano
 Section: Tweaks
 Depends: mobilesubstrate, preferenceloader
 Architecture: iphoneos-arm64
-Version: 1.8.5
-Installed-Size: 2796
-Filename: debs/com.nano.messages26_1.8.5_iphoneos-arm64.deb
-Size: 913274
-MD5sum: 5defbc4dd7f9650c0b459d8dc5da1975
-SHA1: b0f2f86923ea68eda27429e5cc7f2a2ef5e9b4c5
-SHA256: c8e785bf4f190e7f0bddf9d5029faa639dac6503502b78a74eb13f8c1b6f8fd6
-SileoDepiction: https://nanoonsjs.github.io/nano-repo/test/depictions/com.nano.messages26.json
-
-Package: com.nano.messages26
-Name: Messages26
-Description: Messages redesigned in the iOS 26 Liquid Glass style: glass message bar and + app menu, bottom search pill, glass bubbles with swipe to reply, a new contact page with tabs and chat backgrounds, bubble colors, contact frames, Face ID chat lock and more.
-Maintainer: nano
-Author: nano
-Section: Tweaks
-Depends: mobilesubstrate, preferenceloader
-Architecture: iphoneos-arm64e
-Version: 1.8.5
-Installed-Size: 2796
-Filename: debs/com.nano.messages26_1.8.5_iphoneos-arm64e.deb
-Size: 911790
-MD5sum: 2b02fb6466e4502ec206bceeb5af98e1
-SHA1: c47ae8389673c33714604585d1b18e8693e58645
-SHA256: 32a0f230580f0765d9b96fd242433391399cd11a4c645179cd06e6b62a47250f
+Version: 2.1.5
+Installed-Size: 3280
+Filename: debs/com.nano.messages26_2.1.5_iphoneos-arm64.deb
+Size: 1149118
+MD5sum: 9739623d28393b4dba1a19a7e2e5aeda
+SHA1: 6cd6f101342828b26d3f1d3196713f135b836c7b
+SHA256: 3e6c3517671da4f56654a2d559f41430342d41f05746605ca148f64e2b514119
 SileoDepiction: https://nanoonsjs.github.io/nano-repo/test/depictions/com.nano.messages26.json
 
 Package: com.nano.musicpill
@@ -104,13 +66,13 @@ Replaces: com.user.musicpill
 Provides: com.user.musicpill
 Icon: file:///var/jb/usr/share/MusicPill/icon.png
 Architecture: iphoneos-arm64
-Version: 1.8.2
-Installed-Size: 1976
-Filename: debs/com.nano.musicpill_1.8.2_iphoneos-arm64.deb
-Size: 751212
-MD5sum: 113e2584a3c909ea4aedcd4a41bff256
-SHA1: 3ba44c2b7e3c9ceeeb7f511552476b2f051e2e6d
-SHA256: 42da53bb2a5015b6e5c6c66b530ccedaabdf58c49e5006e5d919f7a5ef45e6ee
+Version: 1.21.1
+Installed-Size: 2060
+Filename: debs/com.nano.musicpill_1.21.1_iphoneos-arm64.deb
+Size: 761612
+MD5sum: c9cf2df2a5d8a7e31f49b5f15f1ab3f2
+SHA1: 4bc4f91ac52b5d38d9f3c0a286c9fa0bee8519e7
+SHA256: f48fa28bb9459683d4410204f1ff4dcc1b50d9332118f729a7d8027a887d01ca
 SileoDepiction: https://nanoonsjs.github.io/nano-repo/test/depictions/com.nano.musicpill.json
 
 Package: com.nano.photos26
@@ -125,11 +87,11 @@ Replaces: com.user.photos26
 Provides: com.user.photos26
 Icon: file:///var/jb/usr/share/Photos26/icon.png
 Architecture: iphoneos-arm64
-Version: 3.4.3
+Version: 3.5.1
 Installed-Size: 844
-Filename: debs/com.nano.photos26_3.4.3_iphoneos-arm64.deb
-Size: 483500
-MD5sum: 66c5c09c80b42455ea411fe56023d805
-SHA1: 3623292f23e59e0ea3bd70d7013458e7f7a3ebeb
-SHA256: 1650ae5538ddac0f9f9a2c7ed1073b14dd3d7f61d222ffdc6bf7e827818865ba
+Filename: debs/com.nano.photos26_3.5.1_iphoneos-arm64.deb
+Size: 482048
+MD5sum: 7d1e9c75eef8a7c55257f37b14857047
+SHA1: 424edce766cdaa6305024758a4a98c8ceceed3d8
+SHA256: 59b428bc06a0940efb331417005844d4bcfcb7b645f61ca433728ed4e823596e
 SileoDepiction: https://nanoonsjs.github.io/nano-repo/test/depictions/com.nano.photos26.json

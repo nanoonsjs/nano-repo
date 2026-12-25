@@ -1,462 +1,462 @@
 {
- "minVersion": "0.1",
- "class": "DepictionTabView",
- "tintColor": "#fa3d5f",
- "headerImage": "",
- "tabs": [
-  {
-   "tabname": "Details",
-   "class": "DepictionStackView",
-   "views": [
+  "minVersion": "0.1",
+  "class": "DepictionTabView",
+  "tintColor": "#fa3d5f",
+  "headerImage": "",
+  "tabs": [
     {
-     "class": "DepictionMarkdownView",
-     "markdown": "iOS 26 style Photos viewer: liquid glass buttons and a glass video player. For iOS 15 and 16, every iPhone (A11 and newer). Tested on iPhone 13 Pro Max, iOS 16. Made by nano. (Replaces PhotosGlass.)"
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "iOS 26 style Photos viewer: liquid glass buttons and a glass video player. For iOS 15 and 16, every iPhone (A11 and newer). Tested on iPhone 13 Pro Max, iOS 16. Made by nano. (Replaces PhotosGlass.)"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Version",
+          "text": "3.5.1"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Developer",
+          "text": "nano"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Repo",
+          "text": "nano (test)"
+        }
+      ]
     },
     {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionTableTextView",
-     "title": "Version",
-     "text": "3.4.3"
-    },
-    {
-     "class": "DepictionTableTextView",
-     "title": "Developer",
-     "text": "nano"
-    },
-    {
-     "class": "DepictionTableTextView",
-     "title": "Repo",
-     "text": "nano (test)"
+      "tabname": "Changelog",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 3.4.3",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "The glass always follows LiquidAss (NanoGlass isn't needed)",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 3.4.2",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Glass is LiquidAss's own (its blur setting applies); NanoGlass switch turns it on or off",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 3.4.1",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Glass follows the NanoGlass slider (clear to frosted)",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 3.4",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "With LiquidAss installed, the bar and buttons are the same liquid glass as MusicPill",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 3.3",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "The info sheet from 3.2 is gone again (Apple's info panel as before)",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 3.1",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Glass video player in Recently Deleted; Recover / Delete there use the iOS 26 card; only full-screen photos get framed",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 3.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Delete grows out of the trash button as an iOS 26 glass card",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 2.9",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Video player sits lower; with the bars showing the photo is framed with round corners (full screen when you tap)",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 2.8",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "The look in Camera's photo viewer too (also the camera on the lock screen)",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 2.7",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "New icon (settings and header)",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 2.6.1",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "New settings page; Messages' viewer moved to Messages26 (it's Quick Look there, not Photos).",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 2.6",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Messages too: the photo/video viewer you open from a chat is Photos' own, so it gets the same glass buttons and video player.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 2.5.1",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Back to the 2.3.0 look (the Albums tab changes in 2.4.0 - 2.5.0 are removed); numbered higher so it installs over them.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 2.3.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Light mode (frosted light glass, dark icons), the photo viewer's top bar is glass again (viewer found without the \"Edit\" label; Edit stays hidden, it's the bottom sliders icon), liquid drop on Years / Months / Days / All Photos when you switch.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 2.2.1",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Works after a reboot: buttons recognised without VoiceOver labels, and the Photos-class hooks keep retrying until Photos has loaded them.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 2.1.1",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "The Years/Months/Days bar is styled the moment it appears (hooked directly, no flicker on launch) and the dark backdrop behind it is hidden too.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 2.1.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Years / Months / Days / All Photos bar: compact liquid glass pill that hides when you scroll up and bounces back when you scroll down.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 2.0.2",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Grid top buttons drawn entirely by us inside Apple's button (Apple's pieces only hidden, never moved or resized): no flicker while scrolling, full \"Select\" text, gap to ... in Library and Albums.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 2.0.1",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "X shows on Cancel, Select bigger and spaced from ..., select bar never flashes when opening a photo (needs Apple's selection label).",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 2.0.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Grid top buttons (PXCuratedLibraryOverlayButton) styled from inside each button: glass Select capsule, glass X for Cancel, bigger glass ... circle, larger touch areas; select bar pinned to a fixed spot on screen (no slide-down when Apple moves the toolbar).",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 1.9.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Select bar draws its own share / trash (pressing Apple's), so Apple rebuilding its buttons can't flicker; bar height locked while selecting; grid top glass removed again (debug map of it instead).",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 1.8.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "No flicker when Select opens (Apple's share / trash icons ride inside the splitting circles), grid top buttons on liquid glass: Select capsule (bigger touch area), Cancel -> glass X, bigger ...",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 1.7.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Select bar like iOS 26 (51pt circles, small round pill that hugs its text, icons centered in their circles, extra ... hidden), the split animation replays every time Select opens, middle pill shows \"N Selected\" (iOS 16 has no show-only-selected view to open).",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 1.6.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Select mode found by \"no thumbnail strip on screen\" (the viewer always has one), so no video player / edit there; select bar sized like the tab pill; liquid split animation when Select opens.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 1.5.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Select mode in the grid gets the iOS 26 bar (glass share / trash circles, \"Show Selected (N)\" capsule) and no video player; jelly only on share, trash and back; favorite burst animation; the timer shows the length to the hundredth (00:05.83).",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 1.4.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Hold the video slider: the player turns into a big iOS 26 timer (elapsed 00:01.30 on the left, length on the right, thick bar); jelly runs on real spring physics every frame (no more janky restarted animations).",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 1.3.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Thumbnails rounded the moment they appear (PUTilingView hook), smooth slow scrubbing (one seek at a time, chasing the finger), bigger video slider, iOS 26 jelly on every glass button (swells, leans toward your finger, wobbles back), top back / ... circles jelly too.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 1.2.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Videos stay one thumbnail in the strip (PUScrubberView never expands), playhead hidden, rounded thumbnail tiles, trash circle fixed, white top icons, liquid wobble on the top glass when you swipe to another photo, seamless video looping.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 1.1.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Rounded iOS 26 thumbnails, playhead line hidden, Recently Deleted (no gray bars, glass Delete / Recover, glass top), back-arrow circle, thumbnail strip map in debug to stop the video frame spread next.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 1.0.3",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "The top \"...\" is now whichever right button isn't Edit, so the top glass (back circle, date capsule, ... circle) shows and Edit hides.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "tabname": "Changelog",
-   "class": "DepictionStackView",
-   "views": [
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Version 3.4.3",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "The glass always follows LiquidAss (NanoGlass isn't needed)",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Version 3.4.2",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "Glass is LiquidAss's own (its blur setting applies); NanoGlass switch turns it on or off",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Version 3.4.1",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "Glass follows the NanoGlass slider (clear to frosted)",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Version 3.4",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "With LiquidAss installed, the bar and buttons are the same liquid glass as MusicPill",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Version 3.3",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "The info sheet from 3.2 is gone again (Apple's info panel as before)",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Version 3.1",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "Glass video player in Recently Deleted; Recover / Delete there use the iOS 26 card; only full-screen photos get framed",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Version 3.0",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "Delete grows out of the trash button as an iOS 26 glass card",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Version 2.9",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "Video player sits lower; with the bars showing the photo is framed with round corners (full screen when you tap)",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Version 2.8",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "The look in Camera's photo viewer too (also the camera on the lock screen)",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Version 2.7",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "New icon (settings and header)",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Version 2.6.1",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "New settings page; Messages' viewer moved to Messages26 (it's Quick Look there, not Photos).",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Version 2.6",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "Messages too: the photo/video viewer you open from a chat is Photos' own, so it gets the same glass buttons and video player.",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Version 2.5.1",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "Back to the 2.3.0 look (the Albums tab changes in 2.4.0 - 2.5.0 are removed); numbered higher so it installs over them.",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Version 2.3.0",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "Light mode (frosted light glass, dark icons), the photo viewer's top bar is glass again (viewer found without the \"Edit\" label; Edit stays hidden, it's the bottom sliders icon), liquid drop on Years / Months / Days / All Photos when you switch.",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Version 2.2.1",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "Works after a reboot: buttons recognised without VoiceOver labels, and the Photos-class hooks keep retrying until Photos has loaded them.",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Version 2.1.1",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "The Years/Months/Days bar is styled the moment it appears (hooked directly, no flicker on launch) and the dark backdrop behind it is hidden too.",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Version 2.1.0",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "Years / Months / Days / All Photos bar: compact liquid glass pill that hides when you scroll up and bounces back when you scroll down.",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Version 2.0.2",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "Grid top buttons drawn entirely by us inside Apple's button (Apple's pieces only hidden, never moved or resized): no flicker while scrolling, full \"Select\" text, gap to ... in Library and Albums.",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Version 2.0.1",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "X shows on Cancel, Select bigger and spaced from ..., select bar never flashes when opening a photo (needs Apple's selection label).",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Version 2.0.0",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "Grid top buttons (PXCuratedLibraryOverlayButton) styled from inside each button: glass Select capsule, glass X for Cancel, bigger glass ... circle, larger touch areas; select bar pinned to a fixed spot on screen (no slide-down when Apple moves the toolbar).",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Version 1.9.0",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "Select bar draws its own share / trash (pressing Apple's), so Apple rebuilding its buttons can't flicker; bar height locked while selecting; grid top glass removed again (debug map of it instead).",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Version 1.8.0",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "No flicker when Select opens (Apple's share / trash icons ride inside the splitting circles), grid top buttons on liquid glass: Select capsule (bigger touch area), Cancel -> glass X, bigger ...",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Version 1.7.0",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "Select bar like iOS 26 (51pt circles, small round pill that hugs its text, icons centered in their circles, extra ... hidden), the split animation replays every time Select opens, middle pill shows \"N Selected\" (iOS 16 has no show-only-selected view to open).",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Version 1.6.0",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "Select mode found by \"no thumbnail strip on screen\" (the viewer always has one), so no video player / edit there; select bar sized like the tab pill; liquid split animation when Select opens.",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Version 1.5.0",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "Select mode in the grid gets the iOS 26 bar (glass share / trash circles, \"Show Selected (N)\" capsule) and no video player; jelly only on share, trash and back; favorite burst animation; the timer shows the length to the hundredth (00:05.83).",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Version 1.4.0",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "Hold the video slider: the player turns into a big iOS 26 timer (elapsed 00:01.30 on the left, length on the right, thick bar); jelly runs on real spring physics every frame (no more janky restarted animations).",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Version 1.3.0",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "Thumbnails rounded the moment they appear (PUTilingView hook), smooth slow scrubbing (one seek at a time, chasing the finger), bigger video slider, iOS 26 jelly on every glass button (swells, leans toward your finger, wobbles back), top back / ... circles jelly too.",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Version 1.2.0",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "Videos stay one thumbnail in the strip (PUScrubberView never expands), playhead hidden, rounded thumbnail tiles, trash circle fixed, white top icons, liquid wobble on the top glass when you swipe to another photo, seamless video looping.",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Version 1.1.0",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "Rounded iOS 26 thumbnails, playhead line hidden, Recently Deleted (no gray bars, glass Delete / Recover, glass top), back-arrow circle, thumbnail strip map in debug to stop the video frame spread next.",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSeparatorView"
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "Version 1.0.3",
-     "useBoldText": true,
-     "useBottomMargin": false
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "The top \"...\" is now whichever right button isn't Edit, so the top glass (back circle, date capsule, ... circle) shows and Edit hides.",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSeparatorView"
-    }
-   ]
-  }
- ]
+  ]
 }
