@@ -148,6 +148,20 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
+          "title": "Version 1.21.2",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Works with **Liquid Glass by nya.lol** as well as LiquidAss: the pill uses its glass and sits at the right height\n- Liquid Glass's extra glass on Music's top bars is hidden so MusicPill's own glass buttons show cleanly (no doubles, search X fixed)",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
           "title": "Version 1.20",
           "useBoldText": true,
           "useBottomMargin": false

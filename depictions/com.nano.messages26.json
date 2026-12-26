@@ -205,6 +205,20 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
+          "title": "Version 2.3",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Works with **Liquid Glass by nya.lol** as well as LiquidAss: its glass is used for the bar buttons, the message box and the + button, with no doubled or flickering glass\n- The gray strip behind the message bar is gone, with or without LiquidAss\n- The message box always sits just above the keyboard (word suggestions included), never under it or floating with a gap\n- Contact name now sits on a glass capsule under the photo, with the photo on top, like iOS 26\n- \"Share your name and photo?\" is now an iOS 26 glass pill under the contact's name\n- Contact page: name and photo spaced like iOS 26, and you can slide between the Info / Backgrounds tabs\n- FaceTime: Apple's own menu now opens (a liquid glass tweak styles it)\n- New **Top Blur** option (off by default)\n- Fixed a crash when picking an app from the app strip, and the old iOS 16 bar no longer flashes when a chat opens",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
           "title": "Version 2.1.3",
           "useBoldText": true,
           "useBottomMargin": false
