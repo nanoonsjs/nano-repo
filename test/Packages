@@ -45,13 +45,13 @@ Author: nano
 Section: Tweaks
 Depends: mobilesubstrate, preferenceloader
 Architecture: iphoneos-arm64
-Version: 2.2.14
+Version: 2.2.15
 Installed-Size: 3344
-Filename: debs/com.nano.messages26_2.2.14_iphoneos-arm64.deb
-Size: 1170886
-MD5sum: 614a2ad7207efbefbb8002b1b008b6a2
-SHA1: d60afbbeba816bbffd6e207e1e27b0de475eb939
-SHA256: 71bc8b736af5189662f91b1d1bcf2fda06c9ab54667daecb6dcb74e9cc3377f8
+Filename: debs/com.nano.messages26_2.2.15_iphoneos-arm64.deb
+Size: 1169620
+MD5sum: 753e706ad4e8e58c512031b97bd49107
+SHA1: 45ec75756210d85a32fd2f65583af7e54f528871
+SHA256: 7d5cbc8b7600f0535b4bc6376763448ea0af3f6f8a4bce087ebf72a50d593c33
 SileoDepiction: https://nanoonsjs.github.io/nano-repo/test/depictions/com.nano.messages26.json
 
 Package: com.nano.musicpill
