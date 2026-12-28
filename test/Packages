@@ -87,13 +87,13 @@ Replaces: com.user.photos26
 Provides: com.user.photos26
 Icon: file:///var/jb/usr/share/Photos26/icon.png
 Architecture: iphoneos-arm64
-Version: 4.5.1
+Version: 4.5.2
 Installed-Size: 1064
-Filename: debs/com.nano.photos26_4.5.1_iphoneos-arm64.deb
-Size: 539350
-MD5sum: 3a0205f75a94382d92fb89deed3e1e76
-SHA1: bc8e3070c891a228ec11ea775461aabe0969f37b
-SHA256: 3f06a69685f56f278783d9944ee4a049f4659493cdb1f60ed5bf59550a588c4b
+Filename: debs/com.nano.photos26_4.5.2_iphoneos-arm64.deb
+Size: 538994
+MD5sum: 8c19beeb34d82f5865b911774db12d04
+SHA1: 521347f4fe278ec1abdf912227664549f5642eeb
+SHA256: ca5c3d22e8d1b11c81637324ea73adb92f1ac3ec852ebfb29f4bc55bbe8277e1
 SileoDepiction: https://nanoonsjs.github.io/nano-repo/test/depictions/com.nano.photos26.json
 
 Package: com.nano.nanomirror
