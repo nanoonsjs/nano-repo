@@ -66,13 +66,13 @@ Replaces: com.user.musicpill
 Provides: com.user.musicpill
 Icon: file:///var/jb/usr/share/MusicPill/icon.png
 Architecture: iphoneos-arm64
-Version: 1.21.4
+Version: 1.21.5
 Installed-Size: 2060
-Filename: debs/com.nano.musicpill_1.21.4_iphoneos-arm64.deb
-Size: 764170
-MD5sum: 21e22eb4f39a26ffbda30d1b112f95e7
-SHA1: 333d741f2c510b608c8479c2dfab51d175bc5cf8
-SHA256: 2c397387b244b1deac14ddab68904b5aabb458ebb822b1981404fd8ba0284bdb
+Filename: debs/com.nano.musicpill_1.21.5_iphoneos-arm64.deb
+Size: 764844
+MD5sum: 2b6ed122476c9a8c167fef896d7d0a4c
+SHA1: 938ff7762e1b84c59d00a0d8981bad86a0f0c5e0
+SHA256: 5077a8930e9d26cc473608e3ae7dd6397d310cc86073991513ce156114f315b9
 SileoDepiction: https://nanoonsjs.github.io/nano-repo/test/depictions/com.nano.musicpill.json
 
 Package: com.nano.photos26
