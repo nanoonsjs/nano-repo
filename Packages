@@ -250,7 +250,7 @@ Icon: https://nanoonsjs.github.io/nano-repo/icons/com.nano.musicpill.png?v=17938
 
 Package: com.nano.photos26
 Name: Photos26
-Description: iOS 26 style Photos viewer: liquid glass buttons and a glass video player. For iOS 15 and 16, every iPhone (A11 and newer). Tested on iPhone 13 Pro Max, iOS 16. Made by nano. (Replaces PhotosGlass.)
+Description: iOS 26 style Photos: the iOS 26 tab bar with a liquid glass lens, Years / Months / All in the bar, liquid glass buttons and a glass video player. For iOS 15 and 16, every iPhone (A11 and newer). Tested on iPhone 13 Pro Max, iOS 16. Made by nano. Lens motion and shading after ktiays' UiUi and IPR (MIT). (Replaces PhotosGlass.)
 Maintainer: nano
 Author: nano
 Section: Tweaks
@@ -259,13 +259,13 @@ Conflicts: com.user.photos26
 Replaces: com.user.photos26
 Provides: com.user.photos26
 Architecture: iphoneos-arm
-Version: 3.4.3
-Installed-Size: 844
-Filename: debs/com.nano.photos26_3.4.3_iphoneos-arm.deb
-Size: 483498
-MD5sum: 697a1b8e81f113501c9b492f498939fb
-SHA1: 52e0407f4eed645d320d6a6dda8e5b425535ea6b
-SHA256: 3bff9f7892f61d37bbe64a9190710619fc57cc40c683691b28d1952093730057
+Version: 4.8.1
+Installed-Size: 1080
+Filename: debs/com.nano.photos26_4.8.1_iphoneos-arm.deb
+Size: 546100
+MD5sum: 5b2a0e58bb14d90b55f8a00b864bd782
+SHA1: 8864b51bfba0298b126394051c930b12d64f8280
+SHA256: c53c75bbfa53a6adb5220c5f3b5c157dbf9e82ee5083e304f789ed4a253806a8
 Depiction: https://nanoonsjs.github.io/nano-repo/
 SileoDepiction: https://nanoonsjs.github.io/nano-repo/depictions/com.nano.photos26.json
 Header: https://nanoonsjs.github.io/nano-repo/depictions/img/photos26-header.jpg
@@ -273,7 +273,7 @@ Icon: https://nanoonsjs.github.io/nano-repo/icons/com.nano.photos26.png?v=179419
 
 Package: com.nano.photos26
 Name: Photos26
-Description: iOS 26 style Photos viewer: liquid glass buttons and a glass video player. For iOS 15 and 16, every iPhone (A11 and newer). Tested on iPhone 13 Pro Max, iOS 16. Made by nano. (Replaces PhotosGlass.)
+Description: iOS 26 style Photos: the iOS 26 tab bar with a liquid glass lens, Years / Months / All in the bar, liquid glass buttons and a glass video player. For iOS 15 and 16, every iPhone (A11 and newer). Tested on iPhone 13 Pro Max, iOS 16. Made by nano. Lens motion and shading after ktiays' UiUi and IPR (MIT). (Replaces PhotosGlass.)
 Maintainer: nano
 Author: nano
 Section: Tweaks
@@ -282,13 +282,13 @@ Conflicts: com.user.photos26
 Replaces: com.user.photos26
 Provides: com.user.photos26
 Architecture: iphoneos-arm64
-Version: 3.4.3
-Installed-Size: 844
-Filename: debs/com.nano.photos26_3.4.3_iphoneos-arm64.deb
-Size: 483532
-MD5sum: 30f7590034417099ef67476623f0f9c7
-SHA1: 079830e925e614293092f3cd7d69497c65429fa7
-SHA256: 2cc94930ce07b2321f5c9aa1bc56b84e3aa4cab658944c9c2d04ba63c23fd34b
+Version: 4.8.1
+Installed-Size: 1080
+Filename: debs/com.nano.photos26_4.8.1_iphoneos-arm64.deb
+Size: 546108
+MD5sum: 9f04fdc6b6db6bab0c9b7353d5d1aaca
+SHA1: 4937b87699e99a7826741d0a41f7b9b11c25c069
+SHA256: 6388f87d35e5207225c372b40427b612ad7d5cc4550609b3b296904307f9991b
 Depiction: https://nanoonsjs.github.io/nano-repo/
 SileoDepiction: https://nanoonsjs.github.io/nano-repo/depictions/com.nano.photos26.json
 Header: https://nanoonsjs.github.io/nano-repo/depictions/img/photos26-header.jpg
